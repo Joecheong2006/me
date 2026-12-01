@@ -1,9 +1,13 @@
 _Italic_
+
 __Bold__
+
 Heading 1
 =========
+
 Heading 2
 ---------
+
 [Link][1]
 ⋮
 [1]: http://b.org
