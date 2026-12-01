@@ -23,4 +23,4 @@ Horizontal rule:
 ····print '3 backticks or'
 ····print 'indent 4 spaces'
 
-![image](images/Aaron_Happy.png)
+![image](Aaron_Happy.png)
